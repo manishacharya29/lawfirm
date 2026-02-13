@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSD Law Firm</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        playfair: ['Playfair Display', 'serif'],
+                        roboto: ['Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        'law-gold': '#D4AF37',
+                        'law-navy': '#1A2942',
+                        'law-cream': '#F9F5EB',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-law-cream text-gray-900 font-roboto">
+    <!-- Navigation -->
+    <nav class="bg-law-navy text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <a href="#" class="text-2xl font-bold font-playfair text-law-gold">DSD LAW FIRM</a>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#" class="relative group py-2">
+                        <span class="font-roboto hover:text-law-gold transition-colors duration-300 flex items-center">
+                            <i class="fas fa-home mr-1"></i> Home
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-law-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                    <a href="#" class="relative group py-2">
+                        <span class="font-roboto hover:text-law-gold transition-colors duration-300">About
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-law-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                    <a href="#" class="relative group py-2">
+                        <span class="font-roboto hover:text-law-gold transition-colors duration-300">Practice Areas
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-law-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                    <a href="#" class="relative group py-2">
+                        <span class="font-roboto hover:text-law-gold transition-colors duration-300">Attorneys
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-law-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                    <a href="#" class="relative group py-2">
+                        <span class="font-roboto hover:text-law-gold transition-colors duration-300">Contact
+                            <span class="absolute bottom-0 left-0 w-full h-0.5 bg-law-gold transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300"></span>
+                        </span>
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="menuBtn" class="text-white focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="md:hidden hidden bg-law-navy/90 backdrop-blur-sm pb-4">
+            <div class="container mx-auto px-4 flex flex-col space-y-3">
+                <a href="#" class="block py-2 hover:text-law-gold transition font-roboto"><i class="fas fa-home mr-1"></i> Home</a>
+                <a href="#" class="block py-2 hover:text-law-gold transition font-roboto">About</a>
+                <a href="#" class="block py-2 hover:text-law-gold transition font-roboto">Practice Areas</a>
+                <a href="#" class="block py-2 hover:text-law-gold transition font-roboto">Attorneys</a>
+                <a href="#" class="block py-2 hover:text-law-gold transition font-roboto">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-law-navy text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-black/40 z-10"></div>
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80')] bg-cover bg-center"></div>
+        <div class="container mx-auto px-4 py-32 flex flex-col items-center text-center relative z-20">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 font-playfair leading-tight">
+                <span class="text-law-gold">Justice</span> & <span class="text-law-gold">Excellence</span>
+                <br>Legal Representation
+            </h1>
+            <p class="text-xl mb-10 max-w-2xl font-roboto">Dedicated attorneys committed to protecting your rights and achieving the best possible outcomes for your case.</p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#" class="bg-law-gold text-law-navy hover:bg-white px-8 py-4 rounded-md font-semibold transition font-roboto text-lg">Free Consultation</a>
+                <a href="#" class="border-2 border-white text-white hover:bg-white hover:text-law-navy px-8 py-4 rounded-md font-semibold transition font-roboto text-lg">Learn More</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-playfair text-law-navy">Why Choose <span class="text-law-gold">DSD Law Firm</span></h2>
+                <div class="w-24 h-1 bg-law-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-8 border border-gray-200 rounded-lg hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full bg-law-navy flex items-center justify-center mb-6">
+                        <i class="fas fa-award text-3xl text-law-gold"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Award-Winning Team</h3>
+                    <p class="text-gray-600 font-roboto">Our attorneys have been recognized for their excellence in legal practice and client satisfaction.</p>
+                </div>
+                
+                <div class="p-8 border border-gray-200 rounded-lg hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full bg-law-navy flex items-center justify-center mb-6">
+                        <i class="fas fa-balance-scale text-3xl text-law-gold"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Proven Results</h3>
+                    <p class="text-gray-600 font-roboto">We have a track record of successful cases and favorable outcomes for our clients across all practice areas.</p>
+                </div>
+                
+                <div class="p-8 border border-gray-200 rounded-lg hover:shadow-xl transition-shadow duration-300 flex flex-col items-center text-center">
+                    <div class="w-20 h-20 rounded-full bg-law-navy flex items-center justify-center mb-6">
+                        <i class="fas fa-hands-helping text-3xl text-law-gold"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Client-Centered Approach</h3>
+                    <p class="text-gray-600 font-roboto">We prioritize your needs, providing personalized attention and clear communication throughout your case.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-playfair text-law-navy">Our <span class="text-law-gold">Practice Areas</span></h2>
+                <div class="w-24 h-1 bg-law-gold mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 font-roboto">We offer comprehensive legal services across a wide range of practice areas to meet your needs.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-gavel"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Personal Injury</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">We help victims of accidents receive the compensation they deserve for their injuries and suffering.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Criminal Defense</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">Our experienced attorneys will fight to protect your rights throughout the criminal justice process.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Family Law</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">We provide compassionate representation for divorce, custody, and other family legal matters.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Business Law</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">Comprehensive legal services for businesses of all sizes, from formation to complex litigation.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-scroll"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Estate Planning</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">We'll help you plan for the future with wills, trusts, and comprehensive estate plans.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition group">
+                    <div class="text-law-gold mb-6 text-4xl group-hover:scale-110 transition-transform duration-300">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-navy">Civil Litigation</h3>
+                    <p class="text-gray-600 mb-6 font-roboto">Our skilled litigators represent clients in a wide range of civil disputes and lawsuits.</p>
+                    <a href="#" class="text-law-gold font-medium hover:text-law-navy flex items-center font-roboto group-hover:translate-x-2 transition-transform duration-300">
+                        Learn More <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#" class="inline-block bg-law-navy text-white hover:bg-law-gold px-8 py-4 rounded-md font-semibold transition font-roboto">View All Practice Areas</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 bg-law-navy text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-playfair">Client <span class="text-law-gold">Testimonials</span></h2>
+                <div class="w-24 h-1 bg-law-gold mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto font-roboto text-gray-300">What our clients say about our services and commitment to their cases.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-lg">
+                    <div class="text-law-gold text-4xl mb-4">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 font-roboto italic">DSD Law Firm provided exceptional representation during my personal injury case. Their team was professional, responsive, and genuinely cared about my wellbeing throughout the process.</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Client" class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div>
+                            <h4 class="font-bold font-playfair">Sarah Johnson</h4>
+                            <p class="text-gray-300 text-sm font-roboto">Personal Injury Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-lg">
+                    <div class="text-law-gold text-4xl mb-4">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 font-roboto italic">The attorneys at DSD Law Firm guided me through a complex business dispute with expertise and strategic thinking. Their knowledge of business law is impressive and their results speak for themselves.</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Client" class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div>
+                            <h4 class="font-bold font-playfair">Michael Rodriguez</h4>
+                            <p class="text-gray-300 text-sm font-roboto">Business Law Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm p-8 rounded-lg">
+                    <div class="text-law-gold text-4xl mb-4">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="text-gray-200 mb-6 font-roboto italic">During my divorce, DSD Law Firm provided compassionate and effective representation. They helped me navigate a difficult time with professionalism and understanding.</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 rounded-full bg-gray-300 mr-4">
+                            <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Client" class="w-full h-full object-cover rounded-full">
+                        </div>
+                        <div>
+                            <h4 class="font-bold font-playfair">Jennifer Williams</h4>
+                            <p class="text-gray-300 text-sm font-roboto">Family Law Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attorneys Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 font-playfair text-law-navy">Our <span class="text-law-gold">Attorneys</span></h2>
+                <div class="w-24 h-1 bg-law-gold mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 font-roboto">Meet our team of experienced legal professionals dedicated to serving your needs.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80" alt="Attorney" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-playfair text-law-navy">John Doe, Esq.</h3>
+                        <p class="text-law-gold mb-3 font-roboto font-medium">Managing Partner</p>
+                        <p class="text-gray-600 mb-4 font-roboto">Specializing in corporate law with over 20 years of experience.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fas fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=987&q=80" alt="Attorney" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-playfair text-law-navy">Jane Smith, Esq.</h3>
+                        <p class="text-law-gold mb-3 font-roboto font-medium">Senior Partner</p>
+                        <p class="text-gray-600 mb-4 font-roboto">Expert in family law and estate planning with 15 years of practice.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fas fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg overflow-hidden group">
+                    <div class="h-80 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1556157382-97eda2f9e946?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Attorney" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 font-playfair text-law-navy">Robert Johnson, Esq.</h3>
+                        <p class="text-law-gold mb-3 font-roboto font-medium">Trial Attorney</p>
+                        <p class="text-gray-600 mb-4 font-roboto">Specialized in criminal defense and civil litigation with numerous successful cases.</p>
+                        <div class="flex space-x-3">
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fab fa-linkedin text-xl"></i></a>
+                            <a href="#" class="text-law-navy hover:text-law-gold transition-colors"><i class="fas fa-envelope text-xl"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 text-center">
+                <a href="#" class="inline-block bg-law-navy text-white hover:bg-law-gold px-8 py-4 rounded-md font-semibold transition font-roboto">View All Attorneys</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-20 bg-law-gold">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 font-playfair text-law-navy">Ready to Discuss Your Case?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto font-roboto text-law-navy/80">Schedule a free consultation with our experienced attorneys to understand your legal options.</p>
+            <a href="#" class="inline-block bg-law-navy text-white hover:bg-white hover:text-law-navy px-8 py-4 rounded-md font-semibold transition font-roboto text-lg">Contact Us Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-law-navy text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-gold">DSD Law Firm</h3>
+                    <p class="mb-4 font-roboto text-gray-300">Dedicated to providing exceptional legal services with integrity and commitment to our clients.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-law-gold transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-law-gold transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-law-gold transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="text-gray-300 hover:text-law-gold transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-gold">Practice Areas</h3>
+                    <ul class="space-y-2 font-roboto text-gray-300">
+                        <li><a href="#" class="hover:text-law-gold transition">Personal Injury</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Criminal Defense</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Family Law</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Business Law</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Estate Planning</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-gold">Quick Links</h3>
+                    <ul class="space-y-2 font-roboto text-gray-300">
+                        <li><a href="#" class="hover:text-law-gold transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Our Attorneys</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Testimonials</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">FAQ</a></li>
+                        <li><a href="#" class="hover:text-law-gold transition">Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4 font-playfair text-law-gold">Contact Us</h3>
+                    <ul class="space-y-2 font-roboto text-gray-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2 text-law-gold"></i>
+                            <span>123 Legal Avenue, Suite 500<br>New York, NY 10001</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-law-gold"></i>
+                            <span>(555) 123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-law-gold"></i>
+                            <span>info@dsdlawfirm.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 pt-8 text-center">
+                <p class="text-gray-400 font-roboto">&copy; 2023 DSD Law Firm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menuBtn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
